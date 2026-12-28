@@ -150,12 +150,12 @@ Clone the repository:
 Clone using HTTPS:
 
 ```bash
-git clone https://github.com/rodrigorierafiuba/my-neovim-config.git ~/.config/nvim
+git clone https://github.com/nightforcexz/my-neovim-config.git ~/.config/nvim
 ```
 
 or, if you have `ssh` configured:
 ```bash
-git clone git@github.com:rodrigorierafiuba/my-neovim-config.git ~/.config/nvim
+git clone git@github.com:nightforcexz/my-neovim-config.git ~/.config/nvim
 ```
 
 Start Neovim:
